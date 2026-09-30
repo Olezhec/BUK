@@ -1,0 +1,245 @@
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C8
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=C10
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C10
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C17
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=C37
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C37
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=C38
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C38
+Removed Member From Class: ClassName=UltraBUKmain Member=C38
+Removed Member From Class: ClassName=UltraBUKmain Member=C39
+Removed Member From Class: ClassName=Ethernet Member=C64
+Removed Member From Class: ClassName=U_UltraBUKSDMMC Member=C64
+Removed Member From Class: ClassName=Ethernet Member=C66
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C66
+Removed Member From Class: ClassName=U_UltraBUKSDMMC Member=C66
+Removed Member From Class: ClassName=Ethernet Member=C68
+Removed Member From Class: ClassName=U_UltraBUKRK Member=C68
+Removed Member From Class: ClassName=Ethernet Member=HL1
+Removed Member From Class: ClassName=Ethernet Member=R4
+Removed Member From Class: ClassName=Ethernet Member=R6
+Removed Member From Class: ClassName=Ethernet Member=R8
+Removed Member From Class: ClassName=U_UltraBUKSDMMC Member=R26
+Removed Member From Class: ClassName=U_UltraBUKSDMMC Member=R28
+Removed Member From Class: ClassName=U_UltraBUKRK Member=R32
+Removed Member From Class: ClassName=U_UltraBUKRK Member=R34
+Removed Member From Class: ClassName=U_UltraBUKRK Member=R36
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=R49
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=R51
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=R53
+Change Component Description : Designator=XS2 Old Description=DM3AT-SF-PEJM5
+Держатель карт памяти
+Слот под microSD-карты памяти. Является улучшенной заменой снятого с производства DM3A-SF-PEJ(40). New Description=DM3AT-SF-PEJM5
+Держатель карт памяти
+Слот под microSD-карты памяти. Является улучшенной заменой снятого с производства DM3A-SF-PEJ(40).
+
+Change Component Description : Designator=DD2 Old Description=IC: інтерфейс; рація; full duplex,RS422,RS485; 2,5Мбіт/с; SO8
+Позначення виробника:
+MAX490ESA+
+Символ TME:
+MAX490ESA+ New Description=IC: інтерфейс; рація; full duplex,RS422,RS485; 2,5Мбіт/с; SO8
+Позначення виробника:
+MAX490ESA+
+Символ TME:
+MAX490ESA+
+
+
+Change Component Description : Designator=SB1 Old Description=Мікроперемикач TACT; SPST; Поз: 2; 0,05A/15ВDC; SMD; немає; 1,57Н
+Позначення виробника:
+TL3315NF160Q
+Символ TME:
+TL3315NF160Q New Description=Мікроперемикач TACT; SPST; Поз: 2; 0,05A/15ВDC; SMD; немає; 1,57Н
+Позначення виробника:
+TL3315NF160Q
+Символ TME:
+TL3315NF160Q
+
+
+Change Component Description : Designator=R23 Old Description=Назва VD MAIS RC0603 12.1 kOm 1%
+Назва у виробника RC0603FR-0712K1L
+Виробник YAGEO New Description=
+Назва VD MAIS RC0603 12.1 kOm 1%
+Назва у виробника RC0603FR-0712K1L
+Виробник YAGEO
+Change Component Description : Designator=BQ2 Old Description=Резонатор: керамічний; 25МГц; SMD; 5x3,2x1,3мм; -20?70°C; 18пФ
+Позначення виробника:
+ABM3-25.000MHZ-B2-T
+Символ TME:
+ABM3-25.000MHZ-B2 New Description=Резонатор: керамічний; 25МГц; SMD; 5x3,2x1,3мм; -20?70°C; 18пФ
+Позначення виробника:
+ABM3-25.000MHZ-B2-T
+Символ TME:
+ABM3-25.000MHZ-B2
+
+
+Change Component Description : Designator=K1 Old Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS New Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS
+
+
+Change Component Description : Designator=C40 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C41 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C42 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C43 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Added Member To Class: ClassName=UltraBUKmain Member=Component C8 0603 1,8pf (NP0) 50v ± 0,25pf
+Added Member To Class: ClassName=UltraBUKmain Member=Component C9 0603-100pF-50V-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C10 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C11 0603-4.7uF-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C12 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C13 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C14 0603-4.7uF-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C16 0603-18pF-NPO 50V-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C17 0603 1,8pf (NP0) 50v ± 0,25pf
+Added Member To Class: ClassName=UltraBUKmain Member=Component C18 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C19 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C20 EEEFC1H220P
+Added Member To Class: ClassName=UltraBUKmain Member=Component C21 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C22 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C23 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C24 EEEFC1H220P
+Added Member To Class: ClassName=UltraBUKmain Member=Component C25 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C26 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C27 0603-18pF-NPO 50V-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C28 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C29 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C31 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=Ethernet Member=Component C32 0603-12pF-5%
+Added Member To Class: ClassName=Ethernet Member=Component C33 0603-12pF-5%
+Added Member To Class: ClassName=Ethernet Member=Component C34 TAJR105K025RNJ
+Added Member To Class: ClassName=Ethernet Member=Component C35 0603-470pF-5%
+Added Member To Class: ClassName=Ethernet Member=Component C36 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=Ethernet Member=Component C41 0603-10pF-50V-5%
+Added Member To Class: ClassName=Ethernet Member=Component C42 0603-10pF-50V-5%
+Added Member To Class: ClassName=Ethernet Member=Component C43 0603-10pF-50V-5%
+Added Member To Class: ClassName=Ethernet Member=Component C44 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=Ethernet Member=Component C45 0603-1000pF-100V-5%
+Added Member To Class: ClassName=Ethernet Member=Component C46 0603-1000pF-100V-5%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component C47 TAJR105K025RNJ
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component C48 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C49 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C50 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C51 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C52 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C53 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C54 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C55 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C56 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C57 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C58 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C59 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C60 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C61 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C62 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C63 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component C64 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component C65 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component C66 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component C67 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component C68 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=Ethernet Member=Component HL2 FYLS-0603UEC
+Added Member To Class: ClassName=Ethernet Member=Component HL3 FYLS-0603GD
+Added Member To Class: ClassName=UltraBUKmain Member=Component R2 0603-20Ohm-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component R5 0603-5.1kOhm-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component R6 0603-2.2kOhm-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component R7 0603-20Ohm-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component R8 0603-120Ohm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R9 0603-33Ohm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R12 0603-33Ohm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R14 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R16 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R18 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R19 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R20 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R21 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R22 0603-10kOhm-5%
+Added Member To Class: ClassName=Ethernet Member=Component R23 0603-12.1KOhm-1%
+Added Member To Class: ClassName=Ethernet Member=Component R26 0603-51Ohm-1%
+Added Member To Class: ClassName=Ethernet Member=Component R27 0603-51Ohm-1%
+Added Member To Class: ClassName=Ethernet Member=Component R28 0603-75Ohm-1%
+Added Member To Class: ClassName=Ethernet Member=Component R29 0603-75Ohm-1%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component R31 0603-10kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component R33 0603-10kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component R34 0603-10kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component R35 0603-10kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKSDMMC Member=Component R36 0603-10kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R37 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R39 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R42 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R44 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R46 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R48 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R50 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R51 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R52 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component R53 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R54 0603SAJ0203T50
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R57 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R59 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R61 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R63 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R64 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R65 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R66 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component R67 0603-5.1kOhm-5%
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component VD5 1PS76SB10_115
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component VD6 1PS76SB10_115
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component VT1 IRLML6244TRPBF
+Added Member To Class: ClassName=UltraBUKmain Member=Component XP1 D37P33E4GX00LF

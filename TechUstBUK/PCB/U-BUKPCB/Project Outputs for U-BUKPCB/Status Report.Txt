@@ -1,0 +1,29 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of PCB Document [U-BUKPCB.PcbDoc]
+   Generated File[U-BUKPCB.GTO]
+   Generated File[U-BUKPCB.GTP]
+   Generated File[U-BUKPCB.GTS]
+   Generated File[U-BUKPCB.GTL]
+   Generated File[U-BUKPCB.GBL]
+   Generated File[U-BUKPCB.GBS]
+   Generated File[U-BUKPCB.GBP]
+   Generated File[U-BUKPCB.GBO]
+   Generated File[U-BUKPCB.GM1]
+   Generated File[U-BUKPCB.GM2]
+   Generated File[U-BUKPCB.GM3]
+   Generated File[U-BUKPCB.GM13]
+   Generated File[U-BUKPCB.GM15]
+   Generated File[U-BUKPCB.GM20]
+   Generated File[U-BUKPCB.GKO]
+   Generated File[U-BUKPCB.GPT]
+   Generated File[U-BUKPCB.GPB]
+   Generated File[U-BUKPCB.RUL]
+   Generated File[U-BUKPCB.EXTREP]
+   Generated File[U-BUKPCB.REP]
+
+
+Files Generated   : 20
+Documents Printed : 0
+
+Finished Output Generation At 10:57:05 On 10.06.2025

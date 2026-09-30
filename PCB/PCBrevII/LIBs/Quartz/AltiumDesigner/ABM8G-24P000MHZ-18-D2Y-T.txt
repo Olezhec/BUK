@@ -1,0 +1,82 @@
+# Created by Ultra Librarian 8.3.353 Copyright © 1999-2024
+# Frank Frank, Accelerated Designs
+
+StartFootprints
+
+Footprint (Name "CRYSTAL_ABM8G_ABR")
+Pad (Name "1") (Location -34.4488, 45.2756) (Surface True) (Rotation 0) (ExpandMask 0) (ExpandPaste -20.6692905426025)
+PadShape (Size 41.33858109, 51.18109894) (Shape Rectangular) (Layer Top)
+EndPad
+Pad (Name "2") (Location -34.4488, -45.2756) (Surface True) (Rotation 0) (ExpandMask 0) (ExpandPaste -20.6692905426025)
+PadShape (Size 41.33858109, 51.18109894) (Shape Rectangular) (Layer Top)
+EndPad
+Pad (Name "3") (Location 34.4488, -45.2756) (Surface True) (Rotation 180) (ExpandMask 0) (ExpandPaste -20.6692905426025)
+PadShape (Size 41.33858109, 51.18109894) (Shape Rectangular) (Layer Top)
+EndPad
+Pad (Name "4") (Location 34.4488, 45.2756) (Surface True) (Rotation 180) (ExpandMask 0) (ExpandPaste -20.6692905426025)
+PadShape (Size 41.33858109, 51.18109894) (Shape Rectangular) (Layer Top)
+EndPad
+Line (Width 6) (Start -65.11811066, -80.86614227) (End -65.11811066, 80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start -65.11811066, 80.86614227) (End -63, 80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 65.11811066, 80.86614227) (End 63, 80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 65.11811066, 80.86614227) (End 65.11811066, -80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 65.11811066, -80.86614227) (End 63, -80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start -65.11811066, -80.86614227) (End -63, -80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start -63, -80.86614227) (End -63, -80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start -63, 80.86614227) (End -63, 90.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start -63, 90.86614227) (End 63, 90.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 63, 90.86614227) (End 63, 80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 63, -80.86614227) (End 63, -80.86614227) (Layer Mechanical15) 
+Line (Width 6) (Start 63, -80.86614227) (End -63, -80.86614227) (Layer Mechanical15) 
+Polygon (PointCount 12) (Layer Mechanical15) 
+Point (-65.11811066, -80.86614227)
+Point (-65.11811066, 80.86614227)
+Point (-63, 80.86614227)
+Point (-63, 90.86614227)
+Point (63, 90.86614227)
+Point (63, 80.86614227)
+Point (65.11811066, 80.86614227)
+Point (65.11811066, -80.86614227)
+Point (63, -80.86614227)
+Point (63, -80.86614227)
+Point (-63, -80.86614227)
+Point (-63, -80.86614227)
+EndPolygon
+Line (Width 6) (Start 58, -6.9059814) (End 58, 6.9059814) (Layer TopOverlay) 
+Line (Width 6) (Start -58, 6.9059814) (End -58, -6.9059814) (Layer TopOverlay) 
+Arc (Width 6) (Radius 5) (Location -125.06298828, 45.27558899) (StartAngle 0) (EndAngle 360) (Layer TopOverlay) 
+Line (Width 1) (Start -53, -67) (End 53, -67) (Layer Mechanical13) 
+Line (Width 1) (Start 53, -67) (End 53, 67) (Layer Mechanical13) 
+Line (Width 1) (Start 53, 67) (End -53, 67) (Layer Mechanical13) 
+Line (Width 1) (Start -53, 67) (End -53, -67) (Layer Mechanical13) 
+Arc (Width 0) (Radius 3) (Location -13.77952957, 45.27558899) (StartAngle 0) (EndAngle 360) (Layer Mechanical13) 
+Arc (Width 0) (Radius 12) (Location 0, 67) (StartAngle 180) (EndAngle 360) (Layer Mechanical13) 
+Step (Name CRYSTAL_ABM8G_ABR.step)
+EndFootprint
+EndFootprints
+
+StartComponents
+
+Component (Name "ABM8G-24.000MHZ-18-D2Y-T") (PartCount 1) (DesPrefix "Y?")
+Pin (Location 300, 0) (Rotation 180) (PinType Passive) (Length 300) (Width 0) (Designator Visible "1") (Name Visible "1") (PinSwap 1) (PartSwap 1) (PinSeq 1) (Part 1)
+Pin (Location 300, -300) (Rotation 180) (PinType Passive) (Length 300) (Width 0) (Designator Visible "2") (Name Visible "GND") (PinSwap 1) (PartSwap 1) (PinSeq 2) (Part 1)
+Pin (Location 1300, -300) (Rotation 0) (PinType Passive) (Length 300) (Width 0) (Designator Visible "3") (Name Visible "3") (PinSwap 1) (PartSwap 1) (PinSeq 3) (Part 1)
+Pin (Location 1300, 0) (Rotation 0) (PinType Passive) (Length 300) (Width 0) (Designator Visible "4") (Name Visible "GND") (PinSwap 1) (PartSwap 1) (PinSeq 4) (Part 1)
+Line (Width 5) (Start 700, -100) (End 700, -200) (Part 1)
+Line (Width 5) (Start 700, -200) (End 900, -200) (Part 1)
+Line (Width 5) (Start 900, -100) (End 900, -200) (Part 1)
+Line (Width 5) (Start 700, -100) (End 900, -100) (Part 1)
+Line (Width 5) (Start 700, -75) (End 900, -75) (Part 1)
+Line (Width 5) (Start 700, -225) (End 900, -225) (Part 1)
+Line (Width 5) (Start 1300, -300) (End 800, -300) (Part 1)
+Line (Width 5) (Start 800, -300) (End 800, -225) (Part 1)
+Line (Width 5) (Start 300, 0) (End 800, 0) (Part 1)
+Line (Width 5) (Start 800, 0) (End 800, -75) (Part 1)
+Rectangle (Width 5) (Start 300, -400) (End 1300, 100) (Part 1)
+Parameter (Name "Mfr_Name") (Location 0, 0) (Height 50) (Rotation 0) (Justification Center) (Value "Abracon") (Part 1)
+Parameter (Name "RefDes") (Location 800, 300) (Height 82) (Rotation 0) (Justification Center) (Value "RefDes") (Part 1)
+Parameter (Name "Type") (Location 800, 200) (Height 82) (Rotation 0) (Justification Center) (Value "Type") (Part 1)
+Description (Value "No Description Available") (Part 1)
+Footprint (Name "CRYSTAL_ABM8G_ABR")
+EndComponent
+EndComponents

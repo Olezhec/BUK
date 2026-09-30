@@ -1,0 +1,9 @@
+Manufacturer=ABRACON
+PartNumber=ABM3-25.000MHZ-B2-T
+PartCategory=Crystal or Oscillator
+PackageCategory=Other
+PinCount=2
+Version=7.1
+Released=2020-09-29 10:16:12
+Downloaded=2024-10-31 09:37:02
+3D=Y

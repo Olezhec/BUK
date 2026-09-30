@@ -1,0 +1,189 @@
+Removed Pin From Net: NetName=RK_TRD_Stop Pin=DD4-2
+Removed Pin From Net: NetName=RK_TPRP Pin=DD4-3
+Removed Pin From Net: NetName=PWM%reg_n Pin=DD4-4
+Removed Pin From Net: NetName=RK_GND_3n Pin=DD4-5
+Removed Pin From Net: NetName=Relay1-On Pin=DD4-7
+Removed Pin From Net: NetName=NetC66_2 Pin=DD4-8
+Removed Pin From Net: NetName=NetC67_1 Pin=DD4-9
+Removed Pin From Net: NetName=GND Pin=DD4-10
+Removed Pin From Net: NetName=3.3V Pin=DD4-11
+Removed Pin From Net: NetName=NetBQ1_1 Pin=DD4-12
+Removed Pin From Net: NetName=NetBQ1_3 Pin=DD4-13
+Removed Pin From Net: NetName=NRST Pin=DD4-14
+Removed Pin From Net: NetName=ETH-MDC Pin=DD4-16
+Removed Pin From Net: NetName=RK-CntrlCoil-TPRP Pin=DD4-17
+Removed Pin From Net: NetName=RK_CntrlPiro_TPRP Pin=DD4-18
+Removed Pin From Net: NetName=GND Pin=DD4-19
+Removed Pin From Net: NetName=NetC17_2 Pin=DD4-20
+Removed Pin From Net: NetName=NetC20_2 Pin=DD4-21
+Removed Pin From Net: NetName=RK_GND_5n Pin=DD4-22
+Removed Pin From Net: NetName=ETH-REF-CLK Pin=DD4-23
+Removed Pin From Net: NetName=ETH-MDIO Pin=DD4-24
+Removed Pin From Net: NetName=CntrlPiroTPRP Pin=DD4-25
+Removed Pin From Net: NetName=GND Pin=DD4-26
+Removed Pin From Net: NetName=3.3V Pin=DD4-27
+Removed Pin From Net: NetName=CntrlCoilTPRP Pin=DD4-28
+Removed Pin From Net: NetName=ETH-CRC-DV Pin=DD4-31
+Removed Pin From Net: NetName=ETH-RXD0 Pin=DD4-32
+Removed Pin From Net: NetName=ETH-RXD1 Pin=DD4-33
+Removed Pin From Net: NetName=Ctrl_12V_Out Pin=DD4-35
+Removed Pin From Net: NetName=NetDD3_3 Pin=DD4-38
+Removed Pin From Net: NetName=PWM1in_n Pin=DD4-39
+Removed Pin From Net: NetName=PWM2in_n Pin=DD4-41
+Removed Pin From Net: NetName=PWM1ResIn_n Pin=DD4-43
+Removed Pin From Net: NetName=PWM2ResIn_n Pin=DD4-44
+Removed Pin From Net: NetName=Vbat Pin=DD4-46
+Removed Pin From Net: NetName=ETH-TX-EN Pin=DD4-47
+Removed Pin From Net: NetName=NetC13_2 Pin=DD4-48
+Removed Pin From Net: NetName=GND Pin=DD4-49
+Removed Pin From Net: NetName=3.3V Pin=DD4-50
+Removed Pin From Net: NetName=ETH-TXD0 Pin=DD4-51
+Removed Pin From Net: NetName=ETH-TXD1 Pin=DD4-52
+Removed Pin From Net: NetName=SDMMC2_D0 Pin=DD4-53
+Removed Pin From Net: NetName=SDMMC2_D1 Pin=DD4-54
+Removed Pin From Net: NetName=In_zovn_TRD_Stop_n Pin=DD4-59
+Removed Pin From Net: NetName=RK 28V_n Pin=DD4-60
+Removed Pin From Net: NetName=RK_GND_1n Pin=DD4-61
+Removed Pin From Net: NetName=RK_GND_2n Pin=DD4-62
+Removed Pin From Net: NetName=PWM1out_n Pin=DD4-63
+Removed Pin From Net: NetName=PWM2out_n Pin=DD4-64
+Removed Pin From Net: NetName=RPMout_n Pin=DD4-65
+Removed Pin From Net: NetName=RK_GND_4n Pin=DD4-66
+Removed Pin From Net: NetName=RXD1 Pin=DD4-69
+Removed Pin From Net: NetName=SWDIO Pin=DD4-72
+Removed Pin From Net: NetName=NetC10_2 Pin=DD4-73
+Removed Pin From Net: NetName=GND Pin=DD4-74
+Removed Pin From Net: NetName=3.3V Pin=DD4-75
+Removed Pin From Net: NetName=SCLK Pin=DD4-76
+Removed Pin From Net: NetName=Relay3-On Pin=DD4-85
+Removed Pin From Net: NetName=SDMMC2_CK Pin=DD4-87
+Removed Pin From Net: NetName=SDMMC2_CMD Pin=DD4-88
+Removed Pin From Net: NetName=SDMMC2_D3 Pin=DD4-89
+Removed Pin From Net: NetName=SDMMC2_D3 Pin=DD4-90
+Removed Pin From Net: NetName=SDCD Pin=DD4-91
+Removed Pin From Net: NetName=TXD1 Pin=DD4-92
+Removed Pin From Net: NetName=NetDD4_94 Pin=DD4-94
+Removed Pin From Net: NetName=NetDD2_2 Pin=DD4-97
+Removed Pin From Net: NetName=NetDD2_3 Pin=DD4-98
+Removed Pin From Net: NetName=GND Pin=DD4-99
+Removed Pin From Net: NetName=3.3V Pin=DD4-100
+Removed Pin From Net: NetName=+5V Pin=K23-1
+Removed Pin From Net: NetName=NetD2_2 Pin=K23-2
+Removed Pin From Net: NetName=TPRP_+12V Pin=K23-4
+Removed Pin From Net: NetName=TPRP_+12V_ON Pin=K23-5
+Removed Pin From Net: NetName=TPRP-+12V Pin=K23-6
+Removed Pin From Net: NetName=TPRP_GND_ON Pin=K23-8
+Removed Member From Class: ClassName=UltraBUKmain Member=DD4
+Removed Member From Class: ClassName=U_UltraBUK_TPRP_TRD Member=K23
+Added Component: Designator=K?(PCBComponent_1)
+Added Component: Designator=U1(QFP50P1600X1600X160-100N)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "STM32H743VIT6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5V Pin=K?-1
+Added Pin To Net: NetName=NetD2_2 Pin=K?-2
+Added Pin To Net: NetName=TPRP_+12V Pin=K?-4
+Added Pin To Net: NetName=TPRP_+12V_ON Pin=K?-5
+Added Pin To Net: NetName=TPRP-+12V Pin=K?-7
+Added Pin To Net: NetName=TPRP_GND_ON Pin=K?-8
+Added Pin To Net: NetName=RK_TRD_Stop Pin=U1-2
+Added Pin To Net: NetName=RK_TPRP Pin=U1-3
+Added Pin To Net: NetName=PWM2ResIn_n Pin=U1-4
+Added Pin To Net: NetName=RK_GND_3n Pin=U1-5
+Added Pin To Net: NetName=Relay1-On Pin=U1-7
+Added Pin To Net: NetName=NetC66_2 Pin=U1-8
+Added Pin To Net: NetName=NetC67_1 Pin=U1-9
+Added Pin To Net: NetName=GND Pin=U1-10
+Added Pin To Net: NetName=3.3V Pin=U1-11
+Added Pin To Net: NetName=NetBQ1_1 Pin=U1-12
+Added Pin To Net: NetName=NetBQ1_3 Pin=U1-13
+Added Pin To Net: NetName=NRST Pin=U1-14
+Added Pin To Net: NetName=ETH-MDC Pin=U1-16
+Added Pin To Net: NetName=RK-CntrlCoil-TPRP Pin=U1-17
+Added Pin To Net: NetName=RK_CntrlPiro_TPRP Pin=U1-18
+Added Pin To Net: NetName=GND Pin=U1-19
+Added Pin To Net: NetName=NetC17_2 Pin=U1-20
+Added Pin To Net: NetName=NetC20_2 Pin=U1-21
+Added Pin To Net: NetName=RK_GND_5n Pin=U1-22
+Added Pin To Net: NetName=ETH-REF-CLK Pin=U1-23
+Added Pin To Net: NetName=ETH-MDIO Pin=U1-24
+Added Pin To Net: NetName=CntrlPiroTPRP Pin=U1-25
+Added Pin To Net: NetName=GND Pin=U1-26
+Added Pin To Net: NetName=3.3V Pin=U1-27
+Added Pin To Net: NetName=CntrlCoilTPRP Pin=U1-28
+Added Pin To Net: NetName=ETH-CRC-DV Pin=U1-31
+Added Pin To Net: NetName=ETH-RXD0 Pin=U1-32
+Added Pin To Net: NetName=ETH-RXD1 Pin=U1-33
+Added Pin To Net: NetName=Ctrl_12V_Out Pin=U1-35
+Added Pin To Net: NetName=NetDD3_3 Pin=U1-38
+Added Pin To Net: NetName=PWM1in_n Pin=U1-39
+Added Pin To Net: NetName=PWM2in_n Pin=U1-41
+Added Pin To Net: NetName=PWM1ResIn_n Pin=U1-43
+Added Pin To Net: NetName=PWM%reg_n Pin=U1-44
+Added Pin To Net: NetName=RPMout_n Pin=U1-46
+Added Pin To Net: NetName=ETH-TX-EN Pin=U1-47
+Added Pin To Net: NetName=NetC13_2 Pin=U1-48
+Added Pin To Net: NetName=GND Pin=U1-49
+Added Pin To Net: NetName=3.3V Pin=U1-50
+Added Pin To Net: NetName=ETH-TXD0 Pin=U1-51
+Added Pin To Net: NetName=ETH-TXD1 Pin=U1-52
+Added Pin To Net: NetName=SDMMC2_D0 Pin=U1-53
+Added Pin To Net: NetName=SDMMC2_D1 Pin=U1-54
+Added Pin To Net: NetName=In_zovn_TRD_Stop_n Pin=U1-59
+Added Pin To Net: NetName=RK 28V_n Pin=U1-60
+Added Pin To Net: NetName=RK_GND_1n Pin=U1-61
+Added Pin To Net: NetName=RK_GND_2n Pin=U1-62
+Added Pin To Net: NetName=PWM1out_n Pin=U1-63
+Added Pin To Net: NetName=PWM2out_n Pin=U1-64
+Added Pin To Net: NetName=RK_GND_4n Pin=U1-66
+Added Pin To Net: NetName=RXD1 Pin=U1-69
+Added Pin To Net: NetName=SWDIO Pin=U1-72
+Added Pin To Net: NetName=NetC10_2 Pin=U1-73
+Added Pin To Net: NetName=GND Pin=U1-74
+Added Pin To Net: NetName=3.3V Pin=U1-75
+Added Pin To Net: NetName=SCLK Pin=U1-76
+Added Pin To Net: NetName=Relay3-On Pin=U1-85
+Added Pin To Net: NetName=SDMMC2_CK Pin=U1-87
+Added Pin To Net: NetName=SDMMC2_CMD Pin=U1-88
+Added Pin To Net: NetName=SDMMC2_D3 Pin=U1-89
+Added Pin To Net: NetName=SDMMC2_D3 Pin=U1-90
+Added Pin To Net: NetName=SDCD Pin=U1-91
+Added Pin To Net: NetName=TXD1 Pin=U1-92
+Added Pin To Net: NetName=NetDD4_94 Pin=U1-94
+Added Pin To Net: NetName=NetDD2_2 Pin=U1-97
+Added Pin To Net: NetName=NetDD2_3 Pin=U1-98
+Added Pin To Net: NetName=GND Pin=U1-99
+Added Pin To Net: NetName=3.3V Pin=U1-100
+Change Net Name : Old Net Name=NetDD4_94 New Net Name=NetR6_2
+Added Pin To Net: NetName=NetDD5_1 Pin=DD5-1
+Added Pin To Net: NetName=NetDD5_1 Pin=U1-82
+Added Net: Name=NetDD5_1
+Added Pin To Net: NetName=NetDD5_4 Pin=DD5-4
+Added Pin To Net: NetName=NetDD5_4 Pin=U1-81
+Added Net: Name=NetDD5_4
+Added Pin To Net: NetName=NetDD5_8 Pin=DD5-8
+Added Pin To Net: NetName=NetDD5_8 Pin=U1-83
+Added Net: Name=NetDD5_8
+Added Pin To Net: NetName=NetHL3_2 Pin=HL3-2
+Added Pin To Net: NetName=NetHL3_2 Pin=U1-78
+Added Net: Name=NetHL3_2
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=U1-71
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=U1-70
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=U1-37
+Added Pin To Net: NetName=NetR4_2 Pin=VD2-2
+Added Net: Name=NetR4_2
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component K? RM84-2012-35-1012
+Added Member To Class: ClassName=UltraBUKmain Member=Component U1 STM32H743VIT6
+Added Room: Name=Ethernet
+Added Room: Name=U_UltraBUK_TPRP_TRD
+Added Room: Name=U_UltraBUKRK
+Added Room: Name=U_UltraBUKSDMMC
+Added Room: Name=UltraBUKmain

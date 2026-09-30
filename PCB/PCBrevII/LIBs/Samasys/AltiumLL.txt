@@ -1,0 +1,10 @@
+Olezhec@meta.ua
+Olezhische2007
+C:\Users\olezh\Downloads
+C:\Users\olezh\OneDrive\Документы\AltiumLL\SamacSys.SchLib
+C:\Users\olezh\OneDrive\Документы\AltiumLL\SamacSys.PcbLib
+0
+
+80
+True
+True

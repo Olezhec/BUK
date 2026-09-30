@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=RSTXD1 Pin=XP2-11
+Removed Pin From Net: NetName=RSRXD1 Pin=XP2-23
+Change Component Comment : Designator=C8 Old Comment=0603 1,8pf (NP0) 50v ± 0,25pf New Comment=(0603) 12pf (NP0) 50v ± 5%
+Change Component Comment : Designator=C17 Old Comment=0603 1,8pf (NP0) 50v ± 0,25pf New Comment=(0603) 12pf (NP0) 50v ± 5%
+Change Component Comment : Designator=VD13 Old Comment=BZX84 New Comment=BZX84-A3V0
+Change Component Comment : Designator=XP2 Old Comment=ID25P33E4GV00LF New Comment=D25P33E4GX00LF
+Change component parameters: Designator = "DA2" ("DA2"); Footprint = "SOT230P700x180-4N"; UniqueID = "\ECKEUEJH" ("\ECKEUEJH")
+Change component parameters (AddParameter): Name = "Digi-Key_Part_Number"; Value = "296-21112-1-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DigiKey-Purchase-URL"; Value = "https://snapeda.com/shop?store=DigiKey&id=230526"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser-Purchase-URL"; Value = "https://snapeda.com/shop?store=Mouser&id=230526"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TLV1117-33CDCYR"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "SOT-223-4 Texas Instruments"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/TLV1117-33CDCYR/Texas%20Instruments/view-part/230526/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Texas_Instruments-Purchase-URL"; Value = "https://snapeda.com/shop?store=Texas+Instruments&id=230526"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=RSRXD1 Pin=XP2-11
+Added Pin To Net: NetName=RSTXD1 Pin=XP2-23

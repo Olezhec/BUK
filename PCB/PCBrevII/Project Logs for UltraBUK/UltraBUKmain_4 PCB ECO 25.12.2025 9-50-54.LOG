@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=NetC39_1 Pin=DD4-1
+Change Net Name : Old Net Name=NetC39_1 New Net Name=RST
+Change Net Name : Old Net Name=NetK3_2 New Net Name=NetK4_2
+Change Net Name : Old Net Name=NetSA1_1 New Net Name=NetK3_1
+Added Member To Class: ClassName=U_UltraBUKRK Member=Component K2 HFD23024_1ZP
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component K3 G5Q-14-EU 5VDC

@@ -1,0 +1,370 @@
+Added Component: Designator=C1(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C2(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C3(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C4(CAPC3216X180N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/cl31b105kbhnnne/samsung-electro-mechanics?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5cd9a1c15dad09a7278f50cb1a2e4a6e.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "SAMSUNG"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "187-CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL31B105KBHNNNE?qs=349EhDEZ59oPJzVuH4J5mw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C5(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C6(CAPC3216X180N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/cl31b105kbhnnne/samsung-electro-mechanics?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5cd9a1c15dad09a7278f50cb1a2e4a6e.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.8mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "SAMSUNG"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "187-CL31B105KBHNNNE"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL31B105KBHNNNE?qs=349EhDEZ59oPJzVuH4J5mw%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=C7(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C8(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C9(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C10(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C11(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C12(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C13(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C14(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C15(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C16(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C17(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C18(PCBComponent_1)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D1(SOD2512X110N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://assets.nexperia.com/documents/data-sheet/1PS76SB10.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.1mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Nexperia"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1PS76SB10,115"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DA1(K78xxMT-500R4)
+Added Component: Designator=DD1(PCBComponent_1)
+Added Component: Designator=DD2(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/sn74lvc2g17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DD3(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/sn74lvc2g17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DD4(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/sn74lvc2g17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DD5(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/sn74lvc2g17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DD6(SOT95P280X145-6N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/sn74lvc2g17"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SN74LVC2G17DBVR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "TME Electronic Components Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R3(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R4(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R5(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R6(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=STM32G474CEU6(PCBComponent_1)
+Added Component: Designator=x1(PCBComponent_1)
+Added Component: Designator=x2(PCBComponent_1)
+Added Component: Designator=XP1(PCBComponent_1)
+Added Component: Designator=XP2(PCBComponent_1)
+Added Component: Designator=XP3(PCBComponent_1)
+Added Component: Designator=XP4(PCBComponent_1)
+Added Component: Designator=XP5(PCBComponent_1)
+Added Component: Designator=XP6(PCBComponent_1)
+Added Component: Designator=XP7(PCBComponent_1)
+Added Component: Designator=XP8(PCBComponent_1)
+Added Component: Designator=XP9(PCBComponent_1)
+Added Component: Designator=XP10(PCBComponent_1)
+Added Component: Designator=XP11(PCBComponent_1)
+Added Component: Designator=XP12(PCBComponent_1)
+Added Component: Designator=x(PCBComponent_1)
+Added Pin To Net: NetName=+3.3V Pin=C7-1
+Added Pin To Net: NetName=+3.3V Pin=C8-1
+Added Pin To Net: NetName=+3.3V Pin=C12-2
+Added Pin To Net: NetName=+3.3V Pin=C13-1
+Added Pin To Net: NetName=+3.3V Pin=C14-2
+Added Pin To Net: NetName=+3.3V Pin=C16-1
+Added Pin To Net: NetName=+3.3V Pin=C17-1
+Added Pin To Net: NetName=+3.3V Pin=DD2-5
+Added Pin To Net: NetName=+3.3V Pin=DD3-5
+Added Pin To Net: NetName=+3.3V Pin=DD4-5
+Added Pin To Net: NetName=+3.3V Pin=DD5-5
+Added Pin To Net: NetName=+3.3V Pin=STM32G474CEU6-25
+Added Pin To Net: NetName=+3.3V Pin=STM32G474CEU6-42
+Added Pin To Net: NetName=+3.3V Pin=STM32G474CEU6-47
+Added Pin To Net: NetName=+3.3V Pin=STM32G474CEU6-48
+Added Net: Name=+3.3V
+Added Pin To Net: NetName=+5V Pin=C5-1
+Added Pin To Net: NetName=+5V Pin=C6-2
+Added Pin To Net: NetName=+5V Pin=C9-1
+Added Pin To Net: NetName=+5V Pin=C18-1
+Added Pin To Net: NetName=+5V Pin=D1-2
+Added Pin To Net: NetName=+5V Pin=DA1-3
+Added Pin To Net: NetName=+5V Pin=DD1-16
+Added Pin To Net: NetName=+5V Pin=DD6-5
+Added Pin To Net: NetName=+5V Pin=R1-1
+Added Pin To Net: NetName=+5V Pin=XP12-1
+Added Pin To Net: NetName=+5V Pin=XP12-2
+Added Net: Name=+5V
+Added Pin To Net: NetName=Fuel Flow  5V Pin=DD6-6
+Added Pin To Net: NetName=Fuel Flow  5V Pin=x2-1
+Added Net: Name=Fuel Flow  5V
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=GND Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-2
+Added Pin To Net: NetName=GND Pin=C18-2
+Added Pin To Net: NetName=GND Pin=DA1-2
+Added Pin To Net: NetName=GND Pin=DA1-5
+Added Pin To Net: NetName=GND Pin=DD1-15
+Added Pin To Net: NetName=GND Pin=DD2-2
+Added Pin To Net: NetName=GND Pin=DD3-2
+Added Pin To Net: NetName=GND Pin=DD4-2
+Added Pin To Net: NetName=GND Pin=DD5-2
+Added Pin To Net: NetName=GND Pin=DD6-2
+Added Pin To Net: NetName=GND Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R4-2
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=GND Pin=STM32G474CEU6-3
+Added Pin To Net: NetName=GND Pin=STM32G474CEU6-4
+Added Pin To Net: NetName=GND Pin=STM32G474CEU6-45
+Added Pin To Net: NetName=GND Pin=STM32G474CEU6-46
+Added Pin To Net: NetName=GND Pin=XP2-1
+Added Pin To Net: NetName=GND Pin=XP2-2
+Added Pin To Net: NetName=GND Pin=XP3-1
+Added Pin To Net: NetName=GND Pin=XP3-2
+Added Pin To Net: NetName=GND Pin=XP5-1
+Added Pin To Net: NetName=GND Pin=XP5-2
+Added Pin To Net: NetName=GND Pin=XP8-1
+Added Pin To Net: NetName=GND Pin=XP8-2
+Added Pin To Net: NetName=GND Pin=XP9-1
+Added Pin To Net: NetName=GND Pin=XP9-2
+Added Pin To Net: NetName=GND Pin=XP10-1
+Added Pin To Net: NetName=GND Pin=XP10-2
+Added Net: Name=GND
+Added Pin To Net: NetName=iPWM_2reserve  3,3 V Pin=DD5-6
+Added Pin To Net: NetName=iPWM_2reserve  3,3 V Pin=x1-1
+Added Net: Name=iPWM_2reserve  3,3 V
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=DD1-1
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=DD1-3
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetC2_1 Pin=C2-1
+Added Pin To Net: NetName=NetC2_1 Pin=DD1-5
+Added Net: Name=NetC2_1
+Added Pin To Net: NetName=NetC2_2 Pin=C2-2
+Added Pin To Net: NetName=NetC2_2 Pin=DD1-4
+Added Net: Name=NetC2_2
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Pin To Net: NetName=NetC3_1 Pin=DD1-6
+Added Net: Name=NetC3_1
+Added Pin To Net: NetName=NetC5_2 Pin=C5-2
+Added Pin To Net: NetName=NetC5_2 Pin=DD1-2
+Added Net: Name=NetC5_2
+Added Pin To Net: NetName=NetC10_2 Pin=C10-2
+Added Pin To Net: NetName=NetC10_2 Pin=C11-2
+Added Pin To Net: NetName=NetC10_2 Pin=D1-1
+Added Pin To Net: NetName=NetC10_2 Pin=STM32G474CEU6-1
+Added Pin To Net: NetName=NetC10_2 Pin=STM32G474CEU6-2
+Added Net: Name=NetC10_2
+Added Pin To Net: NetName=NetC15_2 Pin=C15-2
+Added Pin To Net: NetName=NetC15_2 Pin=STM32G474CEU6-29
+Added Net: Name=NetC15_2
+Added Pin To Net: NetName=NetDA1_4 Pin=DA1-4
+Added Pin To Net: NetName=NetDA1_4 Pin=R1-2
+Added Pin To Net: NetName=NetDA1_4 Pin=R3-1
+Added Net: Name=NetDA1_4
+Added Pin To Net: NetName=NetDA1_6 Pin=DA1-6
+Added Pin To Net: NetName=NetDA1_6 Pin=R2-2
+Added Pin To Net: NetName=NetDA1_6 Pin=R4-1
+Added Net: Name=NetDA1_6
+Added Pin To Net: NetName=NetR5_2 Pin=R5-2
+Added Pin To Net: NetName=NetR5_2 Pin=XP11-1
+Added Net: Name=NetR5_2
+Added Pin To Net: NetName=NetR6_2 Pin=R6-2
+Added Pin To Net: NetName=NetR6_2 Pin=XP11-2
+Added Net: Name=NetR6_2
+Added Pin To Net: NetName=PA0 Pin=DD6-3
+Added Pin To Net: NetName=PA0 Pin=STM32G474CEU6-30
+Added Net: Name=PA0
+Added Pin To Net: NetName=PA2 Pin=DD2-4
+Added Pin To Net: NetName=PA2 Pin=STM32G474CEU6-32
+Added Net: Name=PA2
+Added Pin To Net: NetName=PA5 Pin=DD4-3
+Added Pin To Net: NetName=PA5 Pin=STM32G474CEU6-35
+Added Net: Name=PA5
+Added Pin To Net: NetName=PA6 Pin=DD5-1
+Added Pin To Net: NetName=PA6 Pin=STM32G474CEU6-36
+Added Net: Name=PA6
+Added Pin To Net: NetName=PA8 Pin=DD4-1
+Added Pin To Net: NetName=PA8 Pin=STM32G474CEU6-9
+Added Net: Name=PA8
+Added Pin To Net: NetName=PB2 Pin=DD3-6
+Added Pin To Net: NetName=PB2 Pin=STM32G474CEU6-41
+Added Net: Name=PB2
+Added Pin To Net: NetName=PB3 Pin=DD1-11
+Added Pin To Net: NetName=PB3 Pin=STM32G474CEU6-17
+Added Net: Name=PB3
+Added Pin To Net: NetName=PB4 Pin=DD1-12
+Added Pin To Net: NetName=PB4 Pin=STM32G474CEU6-20
+Added Net: Name=PB4
+Added Pin To Net: NetName=PB6 Pin=DD6-1
+Added Pin To Net: NetName=PB6 Pin=STM32G474CEU6-22
+Added Net: Name=PB6
+Added Pin To Net: NetName=PB10 Pin=DD3-4
+Added Pin To Net: NetName=PB10 Pin=STM32G474CEU6-43
+Added Net: Name=PB10
+Added Pin To Net: NetName=PC6 Pin=DD2-6
+Added Pin To Net: NetName=PC6 Pin=STM32G474CEU6-10
+Added Net: Name=PC6
+Added Pin To Net: NetName=PWM_1_In 3.3V Pin=DD4-6
+Added Pin To Net: NetName=PWM_1_In 3.3V Pin=x-1
+Added Net: Name=PWM_1_In 3.3V
+Added Pin To Net: NetName=PWM_1_Out 3,3 V Pin=DD2-1
+Added Pin To Net: NetName=PWM_1_Out 3,3 V Pin=XP4-1
+Added Net: Name=PWM_1_Out 3,3 V
+Added Pin To Net: NetName=PWM_2_In 3.3V Pin=DD4-4
+Added Pin To Net: NetName=PWM_2_In 3.3V Pin=x-2
+Added Net: Name=PWM_2_In 3.3V
+Added Pin To Net: NetName=PWM_2_Out reserve 3,3 V Pin=DD2-3
+Added Pin To Net: NetName=PWM_2_Out reserve 3,3 V Pin=XP4-2
+Added Net: Name=PWM_2_Out reserve 3,3 V
+Added Pin To Net: NetName=RPM 5 V Pin=DD3-1
+Added Pin To Net: NetName=RPM 5 V Pin=XP6-1
+Added Net: Name=RPM 5 V
+Added Pin To Net: NetName=RSRXD1 Pin=DD1-13
+Added Pin To Net: NetName=RSRXD1 Pin=XP7-1
+Added Net: Name=RSRXD1
+Added Pin To Net: NetName=RSTXD1 Pin=DD1-14
+Added Pin To Net: NetName=RSTXD1 Pin=XP7-2
+Added Net: Name=RSTXD1
+Added Pin To Net: NetName=RUD  5V Pin=DD6-4
+Added Pin To Net: NetName=RUD  5V Pin=x2-2
+Added Net: Name=RUD  5V
+Added Pin To Net: NetName=RX in Mavlink Pin=DD3-3
+Added Pin To Net: NetName=RX in Mavlink Pin=XP6-2
+Added Net: Name=RX in Mavlink
+Added Pin To Net: NetName=Vin Pin=C4-2
+Added Pin To Net: NetName=Vin Pin=DA1-1
+Added Pin To Net: NetName=Vin Pin=R2-1
+Added Pin To Net: NetName=Vin Pin=XP1-1
+Added Pin To Net: NetName=Vin Pin=XP1-2
+Added Net: Name=Vin
+Added Class: Name=U-BUKPCB
+Added Room: Name=U-BUKPCB

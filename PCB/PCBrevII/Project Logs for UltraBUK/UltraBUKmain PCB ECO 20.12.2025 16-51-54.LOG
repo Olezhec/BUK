@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=C34 Old Footprint=PCBComponent_1 New Footprint=C0603
+Added Component: Designator=C68(C0603)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C68-1
+Added Pin To Net: NetName=NetB1_1 Pin=C68-2
+Added Member To Class: ClassName=Ethernet Member=Component C68 0603-10uF-25V-10%

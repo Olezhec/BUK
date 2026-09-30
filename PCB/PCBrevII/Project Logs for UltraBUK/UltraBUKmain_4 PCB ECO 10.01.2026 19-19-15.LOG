@@ -1,0 +1,176 @@
+Removed Pin From Net: NetName=+5V Pin=DA1-14
+Removed Pin From Net: NetName=+5V Pin=VD1-1
+Change Component Description : Designator=XS2 Old Description=DM3AT-SF-PEJM5
+Держатель карт памяти
+Слот под microSD-карты памяти. Является улучшенной заменой снятого с производства DM3A-SF-PEJ(40). New Description=DM3AT-SF-PEJM5
+Держатель карт памяти
+Слот под microSD-карты памяти. Является улучшенной заменой снятого с производства DM3A-SF-PEJ(40).
+
+Change Component Description : Designator=DD2 Old Description=IC: інтерфейс; рація; full duplex,RS422,RS485; 2,5Мбіт/с; SO8
+Позначення виробника:
+MAX490ESA+
+Символ TME:
+MAX490ESA+ New Description=IC: інтерфейс; рація; full duplex,RS422,RS485; 2,5Мбіт/с; SO8
+Позначення виробника:
+MAX490ESA+
+Символ TME:
+MAX490ESA+
+
+
+Change Component Description : Designator=SB1 Old Description=Мікроперемикач TACT; SPST; Поз: 2; 0,05A/15ВDC; SMD; немає; 1,57Н
+Позначення виробника:
+TL3315NF160Q
+Символ TME:
+TL3315NF160Q New Description=Мікроперемикач TACT; SPST; Поз: 2; 0,05A/15ВDC; SMD; немає; 1,57Н
+Позначення виробника:
+TL3315NF160Q
+Символ TME:
+TL3315NF160Q
+
+
+Change Component Description : Designator=R23 Old Description=Назва VD MAIS RC0603 12.1 kOm 1%
+Назва у виробника RC0603FR-0712K1L
+Виробник YAGEO New Description=
+Назва VD MAIS RC0603 12.1 kOm 1%
+Назва у виробника RC0603FR-0712K1L
+Виробник YAGEO
+Change Component Description : Designator=BQ2 Old Description=Резонатор: керамічний; 25МГц; SMD; 5x3,2x1,3мм; -20?70°C; 18пФ
+Позначення виробника:
+ABM3-25.000MHZ-B2-T
+Символ TME:
+ABM3-25.000MHZ-B2 New Description=Резонатор: керамічний; 25МГц; SMD; 5x3,2x1,3мм; -20?70°C; 18пФ
+Позначення виробника:
+ABM3-25.000MHZ-B2-T
+Символ TME:
+ABM3-25.000MHZ-B2
+
+
+Change Component Description : Designator=K1 Old Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS New Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS
+
+
+Change Component Description : Designator=K2 Old Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS New Description=Реле: електромагнітнe; SPDT; Uкотушки: 24ВDC; 2А; 0,5A/125ВAC; PCB
+Позначення виробника:
+HFD23/024-1ZS
+Символ TME:
+HFD23/024-1ZS
+
+
+Change Component Description : Designator=C40 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C41 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C42 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Change Component Description : Designator=C43 Old Description=Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388 New Description=
+Чіп кераміка (0603) 10pf (NP0) 50v ± 5%
+SMD-конденсатор
+Конденсатор керамический, SMD 0603, номинальная емкость: 10pF, номинальное напряжение: 50V, точность +/-5% CL10C100JB8NFNC
+
+Тип корпуса: CAP0603
+Производитель: SAMSUNG
+код товара: 00-00034388
+Added Component: Designator=C69(C0603)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C70(C0603)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DA5(LTC4413EDD)
+Added Component: Designator=R68(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R69(RESC1607X60N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "0603 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/RC0603FR-071KL/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C69-2
+Added Pin To Net: NetName=GND Pin=C70-2
+Added Pin To Net: NetName=GND Pin=DA5-3
+Added Pin To Net: NetName=+5V Pin=DA5-6
+Added Pin To Net: NetName=+5V Pin=DA5-10
+Added Pin To Net: NetName=GND Pin=R68-1
+Added Pin To Net: NetName=GND Pin=R69-1
+Added Pin To Net: NetName=+5Vcc Pin=C70-1
+Added Pin To Net: NetName=+5Vcc Pin=DA1-14
+Added Pin To Net: NetName=+5Vcc Pin=DA5-1
+Added Net: Name=+5Vcc
+Added Pin To Net: NetName=+5Vusb Pin=C69-1
+Added Pin To Net: NetName=+5Vusb Pin=DA5-5
+Added Pin To Net: NetName=+5Vusb Pin=VD1-1
+Added Net: Name=+5Vusb
+Added Pin To Net: NetName=NetDA5_2 Pin=DA5-2
+Added Pin To Net: NetName=NetDA5_2 Pin=R68-2
+Added Net: Name=NetDA5_2
+Added Pin To Net: NetName=NetDA5_4 Pin=DA5-4
+Added Pin To Net: NetName=NetDA5_4 Pin=R69-2
+Added Net: Name=NetDA5_4
+Added Member To Class: ClassName=UltraBUKmain Member=Component C69 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component C70 0603-0.1uF-50V-10%
+Added Member To Class: ClassName=UltraBUKmain Member=Component DA5 LTC4413EDD
+Added Member To Class: ClassName=UltraBUKmain Member=Component R68 0603-5.1kOhm-5%
+Added Member To Class: ClassName=UltraBUKmain Member=Component R69 0603-5.1kOhm-5%
+Added Room: Name=U_UltraBUK_TPRP_TRD
+Added Room: Name=UltraBUKmain

@@ -1,0 +1,9 @@
+Change Component Comment: Designator=K3 Old Comment=RM84-2012-35-1012 New Comment=AZ733_2CE_12DE
+Change Pin Designator/Name:  Old Designator=K3-3 Old Name=22_NC New Designator =A2_COIL New Name=2
+Change Pin Designator/Name:  Old Designator=K3-6 Old Name=12_NC New Designator =11_COM New Name=7
+Change Pin Designator/Name:  Old Designator=K3-1 Old Name=A1_COIL New Designator =14_NO New Name=8
+Change Pin Designator/Name:  Old Designator=K3-2 Old Name=A2_COIL New Designator =A1_COIL New Name=1
+Change Pin Designator/Name:  Old Designator=K3-4 Old Name=21_COM New Designator =22_NC New Name=3
+Change Pin Designator/Name:  Old Designator=K3-5 Old Name=24_NO New Designator =21_COM New Name=4
+Change Pin Designator/Name:  Old Designator=K3-8 Old Name=14_NO New Designator =24_NO New Name=5
+Change Pin Designator/Name:  Old Designator=K3-7 Old Name=11_COM New Designator =12_NC New Name=6

@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=Vbat Pin=DD4-6
+Removed Pin From Net: NetName=SDMMC2_D3 Pin=DD4-89
+Removed Pin From Net: NetName=D+ Pin=R1-1
+Removed Pin From Net: NetName=+5V Pin=R1-2
+Removed Pin From Net: NetName=+28V Pin=R50-2
+Removed Pin From Net: NetName=TPRP_+12V_ON Pin=R66-2
+Removed Member From Class: ClassName=UltraBUKmain Member=R1
+Change Component Footprint: Designator=J1 Old Footprint=CONN_D37P33E4GX00LF_AMP New Footprint=D37P33E4GX00LF
+Change Component Comment : Designator=R18 Old Comment=0603-1.5kOhm-5% New Comment=0603-1.5k-5%
+Change Component Comment : Designator=C66 Old Comment=CC0603KRX7R7BB104 New Comment=0603 1,8pf (NP0) 50v ± 0,25pf
+Change Component Comment : Designator=C67 Old Comment=CC0603KRX7R7BB104 New Comment=0603 1,8pf (NP0) 50v ± 0,25pf
+Change Component Comment : Designator=K3 Old Comment=RM84-2012-35-1012 New Comment=RM84-2012-35-1005
+Change Component Designator: OldDesignator=3 NewDesignator=C35
+Change component parameters: Designator = "J1" ("J1"); Footprint = "CONN_D37P33E4GX00LF_AMP"; UniqueID = "\LTGZQPRN" ("\LTGZQPRN")
+Change component parameters: Designator = "C18" ("C18"); Footprint = "PCBComponent_1"; UniqueID = "\SFPJZNLQ" ("\SFPJZNLQ")
+Change component parameters: Designator = "C22" ("C22"); Footprint = "PCBComponent_1"; UniqueID = "\GCFLKLTS" ("\GCFLKLTS")
+Change component parameters: Designator = "C28" ("C28"); Footprint = "PCBComponent_1"; UniqueID = "\PBQYXMKM" ("\PBQYXMKM")
+Change component parameters: Designator = "T1" ("T1"); Footprint = "PCBComponent_1"; UniqueID = "\UIORWSUL\JJXNCBMO" ("\UIORWSUL\JJXNCBMO")
+Change component parameters: Designator = "XS2" ("XS2"); Footprint = "PCBComponent_1"; UniqueID = "\AKHGNMQN\PNOMDSMB" ("\AKHGNMQN\PNOMDSMB")
+Added Pin To Net: NetName=SDMMC2_D2 Pin=DD4-89
+Change Net Name : Old Net Name=TPRP-+12V New Net Name=TPRP+12V
+Added Member To Class: ClassName=Ethernet Member=Component DD6 LAN8742A-CZ-TR
+Added Member To Class: ClassName=U_UltraBUK_TPRP_TRD Member=Component K3 RM84-2012-35-1005
+Added Room: Name=Ethernet
+Added Room: Name=U_UltraBUK_TPRP_TRD
+Added Room: Name=U_UltraBUKRK
+Added Room: Name=U_UltraBUKSDMMC
+Added Room: Name=UltraBUKmain

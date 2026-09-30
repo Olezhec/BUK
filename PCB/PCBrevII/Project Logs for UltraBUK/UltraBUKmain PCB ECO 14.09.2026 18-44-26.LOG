@@ -1,0 +1,10 @@
+Change Component Footprint: Designator=VD14 Old Footprint=SODFL3716X120N New Footprint=SM4001PL-TP
+Change Component Footprint: Designator=VD15 Old Footprint=SODFL3716X120N New Footprint=SM4001PL-TP
+Change Component Footprint: Designator=VD16 Old Footprint=SODFL3716X120N New Footprint=SM4001PL-TP
+Change Component Comment : Designator=VD13 Old Comment=BZX84-A3V0 New Comment=BZX84
+Change Component Comment : Designator=VD14 Old Comment=SM4001PL-TP New Comment=SM4001PL
+Change Component Comment : Designator=VD15 Old Comment=SM4001PL-TP New Comment=SM4001PL
+Change Component Comment : Designator=VD16 Old Comment=SM4001PL-TP New Comment=SM4001PL
+Change component parameters: Designator = "VD14" ("VD14"); Footprint = "SODFL3716X120N"; UniqueID = "\FJULLRHL\OUHUOHQX" ("\FJULLRHL\OUHUOHQX")
+Change component parameters: Designator = "VD15" ("VD15"); Footprint = "SODFL3716X120N"; UniqueID = "\FJULLRHL\GVUAIZZO" ("\FJULLRHL\GVUAIZZO")
+Change component parameters: Designator = "VD16" ("VD16"); Footprint = "SODFL3716X120N"; UniqueID = "\FJULLRHL\TNWSUBXE" ("\FJULLRHL\TNWSUBXE")

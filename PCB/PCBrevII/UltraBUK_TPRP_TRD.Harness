@@ -1,0 +1,2 @@
+PWR1=+5V,GND
+TPRP_TRD=Out_zovn_TRD_Stop,ZhivlTRD_Stop,TRD_Stop,In_zovn_TRD_Stop,RK_TRD_Stop,TPRP_+12V,TPRP_GND,TPRP_+12V_ON,TPRP_GND_ON,RK_TPRP,ะส CntrlCoilTPRP,CtrlCoilTPRP,RK_CntrlPiroTPRP,CntrlPiro_TPRP,Ctrl_12V_Out,Ctrl_12V

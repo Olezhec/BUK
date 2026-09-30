@@ -1,0 +1,9 @@
+Manufacturer=Murata Electronics
+PartNumber=BLM18PG121SN1D
+PartCategory=Ferrite Bead
+PackageCategory=Other
+PinCount=2
+Version=3.3
+Released=2023-03-07 11:18:10
+Downloaded=2024-10-16 13:31:20
+3D=Y

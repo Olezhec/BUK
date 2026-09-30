@@ -1,0 +1,9 @@
+Change Component Footprint: Designator=XS2 Old Footprint=DM3ATSFPEJM5 New Footprint=PCBComponent_1
+Change Component Footprint: Designator=C18 Old Footprint=EEE1AA221P New Footprint=PCBComponent_1
+Change Component Footprint: Designator=C22 Old Footprint=EEE1AA221P New Footprint=PCBComponent_1
+Change Component Footprint: Designator=C28 Old Footprint=EEE1AA221P New Footprint=PCBComponent_1
+Change Component Footprint: Designator=T1 Old Footprint=SOIC127P940X597-16N New Footprint=PCBComponent_1
+Change Pin Designator/Name:  Old Designator=DD4-6 Old Name=VBAT New Designator =PB10 New Name=46
+Change Pin Designator/Name:  Old Designator=DD4-44 Old Name=PE14 New Designator =PE5 New Name=4
+Change Pin Designator/Name:  Old Designator=DD4-4 Old Name=PE5 New Designator =PE14 New Name=44
+Change Pin Designator/Name:  Old Designator=DD4-46 Old Name=PB10 New Designator =PC8 New Name=65

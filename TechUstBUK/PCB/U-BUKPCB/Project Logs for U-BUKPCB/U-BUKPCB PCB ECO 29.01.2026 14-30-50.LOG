@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=RX in Mavlink Pin=DD3-3
+Removed Pin From Net: NetName=PB10 Pin=DD3-4
+Added Pin To Net: NetName=PB10 Pin=DD3-3
+Added Pin To Net: NetName=RX in Mavlink Pin=DD3-4
+Change Net Name : Old Net Name=PB10 New Net Name=TX_Mav
+Added Member To Class: ClassName=U-BUKPCB Member=Component XP13 DS1004-02-123
